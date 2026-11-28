@@ -55,10 +55,10 @@ if __name__ == '__main__':
     args = parser.parse_args()
 
     # load data
-    clean_fs = glob(f"{args.input_path}/removal/*")
-    edited_fs = glob(f"{args.input_path}/obj_bbox/*.png")
-    bbox_fs = glob(f"{args.input_path}/obj_bbox/*.json")
-    plane_mask_fs = glob(f"{args.input_path}/plane_masks/*")
+    clean_fs = sorted(glob(f"{args.input_path}/removal/*"))
+    edited_fs = sorted(glob(f"{args.input_path}/obj_bbox/*.png"))
+    bbox_fs = sorted(glob(f"{args.input_path}/obj_bbox/*.json"))
+    plane_mask_fs = sorted(glob(f"{args.input_path}/plane_masks/*"))
     nframe = len(clean_fs)
 
     roma_model = roma_outdoor(device="cuda")

@@ -95,7 +95,7 @@ CUDA_VISIBLE_DEVICES=0 python test_removal.py \
   --output_path="demo_removal" \
   --resume_from_checkpoint="best" \
   --val_cfg=1.0 \
-  --img_size=256 \ 
+  --img_size=256 \
   --sampling_interval=1.0 \
   --dataset_names realworld \
   --reference_path="inpainted" \
@@ -108,7 +108,7 @@ CUDA_VISIBLE_DEVICES=0 python test_removal.py \
   --output_path="demo_removal" \
   --resume_from_checkpoint="best" \
   --val_cfg=1.0 \
-  --img_size=512 \ 
+  --img_size=512 \
   --sampling_interval=1.0 \
   --dataset_names realworld \
   --reference_path="inpainted" \

@@ -1,5 +1,5 @@
 from roma.models.matcher import *
-from roma.models.matcher import *
+from roma.models.encoders import CNNandDinov2
 from roma.models.transformer import Block, TransformerDecoder, MemEffAttention
 
 
